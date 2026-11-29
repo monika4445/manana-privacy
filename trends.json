@@ -43,14 +43,14 @@
       "song": "Sunny Side"
     },
     {
-      "template": "edit_flash_dump",
+      "template": "edit_card_stack",
       "title": {
-        "en": "New Year's Eve photo dump, fast cuts",
-        "ru": "Новогодний фотодамп с быстрыми склейками",
-        "hy": "Ամանորյա ֆոտոդամփ՝ արագ կադրերով",
-        "fr": "Photo dump du Nouvel An, coupes rapides"
+        "en": "Christmas movies to watch, one card per film",
+        "ru": "Новогодние фильмы на вечер: по карточке на фильм",
+        "hy": "Ամանորյա ֆիլմեր դիտելու համար՝ մեկ քարտ ամեն ֆիլմի համար",
+        "fr": "Films de Noël à regarder, une carte par film"
       },
-      "song": "Mirror Ball"
+      "song": "Rainy Window"
     }
   ]
 }
