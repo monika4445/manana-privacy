@@ -3,22 +3,22 @@
   "month": "2026-12",
   "trends": [
     {
-      "template": "recap",
-      "title": {
-        "en": "Your 2026 recap, on the beat",
-        "ru": "Ваш 2026 год в фото, в такт музыке",
-        "hy": "Ձեր 2026 թվականը՝ երաժշտության տակտով",
-        "fr": "Votre année 2026, sur le beat"
-      },
-      "song": "First Light"
-    },
-    {
       "template": "edit_day_in_my_life",
       "title": {
         "en": "Vlogmas: a December day in my life",
         "ru": "Влогмас: мой декабрьский день",
         "hy": "Վլոգմաս՝ իմ դեկտեմբերյան օրը",
         "fr": "Vlogmas : ma journée de décembre"
+      },
+      "song": "Coffee Date"
+    },
+    {
+      "template": "edit_day_hours",
+      "title": {
+        "en": "A day in my life, hour by hour",
+        "ru": "Мой день по часам",
+        "hy": "Իմ օրը՝ ժամ առ ժամ",
+        "fr": "Ma journée, heure par heure"
       },
       "song": "Coffee Date"
     },
@@ -43,14 +43,14 @@
       "song": "Sunny Side"
     },
     {
-      "template": "edit_card_stack",
+      "template": "recap",
       "title": {
-        "en": "Christmas movies to watch, one card per film",
-        "ru": "Новогодние фильмы на вечер: по карточке на фильм",
-        "hy": "Ամանորյա ֆիլմեր դիտելու համար՝ մեկ քարտ ամեն ֆիլմի համար",
-        "fr": "Films de Noël à regarder, une carte par film"
+        "en": "Your 2026 recap, on the beat",
+        "ru": "Ваш 2026 год в фото, в такт музыке",
+        "hy": "Ձեր 2026 թվականը՝ երաժշտության տակտով",
+        "fr": "Votre année 2026, sur le beat"
       },
-      "song": "Rainy Window"
+      "song": "First Light"
     }
   ]
 }
